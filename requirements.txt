@@ -1,0 +1,7 @@
+python-dotenv~=1.0.1
+pandas
+semantic-kernel>=1.35.3
+semantic-kernel[azure]
+semantic-kernel[mcp]
+uvicorn
+ipykernel~=6.29.5
